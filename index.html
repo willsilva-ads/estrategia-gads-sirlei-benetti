@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estratégia Google Ads V2 - Sirlei Benetti</title>
+    <!-- Google Fonts: Plus Jakarta Sans for UI, Outfit for Headers -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <div class="logo-text">
+                        <h1>Sirlei Benetti</h1>
+                        <span>Mentora & Palestrante</span>
+                    </div>
+                </div>
+            </div>
+            <nav class="sidebar-menu">
+                <ul>
+                    <li class="active" data-section="dashboard"><a href="#dashboard"><i class="fa-solid fa-chart-line"></i> Painel Geral</a></li>
+                    <li data-section="comparison"><a href="#comparison"><i class="fa-solid fa-code-compare"></i> Comparativo de Termos</a></li>
+                    <li data-section="keywords"><a href="#keywords"><i class="fa-solid fa-key"></i> Biblioteca de Termos (100)</a></li>
+                    <li data-section="negatives"><a href="#negatives"><i class="fa-solid fa-ban"></i> Palavras Negativas</a></li>
+                    <li data-section="simulator"><a href="#simulator"><i class="fa-solid fa-calculator"></i> Simulador de CPC</a></li>
+                    <li data-section="recommendations"><a href="#recommendations"><i class="fa-solid fa-lightbulb"></i> Recomendações</a></li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <!-- V2: Clean client footer -->
+                <div class="client-footer">
+                    <span>Sirlei Benetti Mentoria</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="content-header">
+                <div class="header-title">
+                    <h2>Estratégia de Campanha de Pesquisa (V2)</h2>
+                    <p>Reativação e Otimização Cirúrgica do Google Ads</p>
+                </div>
+                
+                <div class="header-controls">
+                    <!-- Light/Dark Mode Switcher -->
+                    <button id="themeToggle" class="theme-toggle-btn" title="Alternar Tema">
+                        <i class="fa-solid fa-sun icon-sun"></i>
+                        <i class="fa-solid fa-moon icon-moon"></i>
+                    </button>
+                    
+                    <div class="quick-status">
+                        <div class="status-item">
+                            <span class="status-label">Orçamento Diário</span>
+                            <span class="status-value highlight">R$ 16,00</span>
+                        </div>
+                        <div class="status-item">
+                            <span class="status-label">Geolocalização</span>
+                            <span class="status-value">Sul e Sudeste</span>
+                        </div>
+                        <div class="status-item">
+                            <span class="status-label">Objetivo</span>
+                            <span class="status-value">Formulário de Leads</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- SECTION 1: DASHBOARD -->
+            <section id="dashboard" class="content-section active">
+                <div class="welcome-banner">
+                    <div class="banner-body">
+                        <h3>Painel Estratégico 👋</h3>
+                        <p>Aqui está o planejamento estratégico de rede de pesquisa estruturado para a mentora <strong>Sirlei Benetti</strong>. Com um orçamento focado de <strong>R$ 16,00/dia</strong>, nosso foco é a máxima eficiência. Usar termos inteligentes e otimizados evita desperdício e converte diretamente no fundo do funil.</p>
+                    </div>
+                    <div class="banner-action">
+                        <button class="btn btn-primary" onclick="scrollToSection('comparison')">
+                            <i class="fa-solid fa-code-compare"></i> Ver Comparativo
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Strategic Metrics Grid -->
+                <div class="grid grid-3">
+                    <div class="card card-kpi success">
+                        <div class="card-header">
+                            <div class="kpi-icon"><i class="fa-solid fa-star"></i></div>
+                            <span class="kpi-tag">Alta Performance (Core)</span>
+                        </div>
+                        <div class="card-body">
+                            <h4>"contratar palestrante motivacional"</h4>
+                            <div class="kpi-main">50% <span class="subtext">Conversão</span></div>
+                            <p class="kpi-desc">Excelente custo por lead histórico de <strong>R$ 14,50</strong> (1 lead a cada 2 cliques).</p>
+                        </div>
+                    </div>
+                    <div class="card card-kpi info">
+                        <div class="card-header">
+                            <div class="kpi-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <span class="kpi-tag">Marca Própria</span>
+                        </div>
+                        <div class="card-body">
+                            <h4>[sirlei benetti]</h4>
+                            <div class="kpi-main">R$ 2,01 <span class="subtext">CPC Médio</span></div>
+                            <p class="kpi-desc">Garante conversão muito barata e consolida a autoridade de quem já a busca diretamente.</p>
+                        </div>
+                    </div>
+                    <div class="card card-kpi danger">
+                        <div class="card-header">
+                            <div class="kpi-icon"><i class="fa-solid fa-circle-exclamation"></i></div>
+                            <span class="kpi-tag">Ralo de Dinheiro</span>
+                        </div>
+                        <div class="card-body">
+                            <h4>"contratar palestrante" (amplo)</h4>
+                            <div class="kpi-main">R$ 141 <span class="subtext">Desperdiçados</span></div>
+                            <p class="kpi-desc">Gerou 25 cliques e <strong>zero leads</strong>. Termos excessivamente genéricos precisam ser evitados.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: COMPARATIVE ANALYSIS (OLD VS NEW) -->
+            <section id="comparison" class="content-section">
+                <div class="section-title-bar">
+                    <div>
+                        <h3><i class="fa-solid fa-code-compare"></i> Comparativo de Termos (Antigos vs Nova Estratégia)</h3>
+                        <p>Análise detalhada do histórico de palavras-chave da campanha anterior versus a proposta otimizada V2.</p>
+                    </div>
+                </div>
+
+                <div class="card comparison-card">
+                    <div class="card-title">
+                        <h4>Histórico da Campanha Anterior (Dados do Relatório)</h4>
+                    </div>
+                    <div class="card-body">
+                        <p class="margin-bottom-sm">O histórico da campanha anterior contava com 19 termos configurados. Desses 19, a maioria possuía pouca ou nenhuma qualificação ou gerava cliques sem conversão. Apenas 2 termos geraram leads efetivos.</p>
+                        
+                        <div class="table-responsive">
+                            <table class="styled-table" id="comparisonTable">
+                                <thead>
+                                    <tr>
+                                        <th>Palavra-chave Histórica</th>
+                                        <th>Tipo Corresp.</th>
+                                        <th class="text-center">Cliques</th>
+                                        <th class="text-center">Impr.</th>
+                                        <th class="text-center">CTR</th>
+                                        <th class="text-center">CPC Médio</th>
+                                        <th class="text-center">Custo</th>
+                                        <th class="text-center">Conversões</th>
+                                        <th>Diagnóstico & Ação Estratégica V2</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Rendered dynamically by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: KEYWORDS LIBRARY -->
+            <section id="keywords" class="content-section">
+                <div class="section-title-bar">
+                    <div>
+                        <h3><i class="fa-solid fa-key"></i> Biblioteca de Palavras-Chave Propostas (100 Termos)</h3>
+                        <p>Filtrados, segmentados por intenção de busca corporativa e prontos para uso.</p>
+                    </div>
+                    <div class="controls-wrapper">
+                        <!-- Match Type Selector -->
+                        <div class="match-type-control">
+                            <span class="control-label">Correspondência:</span>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="matchType" value="phrase" checked>
+                                    <span class="radio-custom">"Frase"</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="matchType" value="exact">
+                                    <span class="radio-custom">[Exata]</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="matchType" value="broad">
+                                    <span class="radio-custom">Ampla</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tabs and Search Box -->
+                <div class="filter-bar">
+                    <div class="tabs">
+                        <button class="tab-btn active" data-category="all">Todos (100)</button>
+                        <button class="tab-btn" data-category="fundo">1. Contratação (25)</button>
+                        <button class="tab-btn" data-category="lideranca">2. Liderança (25)</button>
+                        <button class="tab-btn" data-category="comunicacao">3. Comunicação (25)</button>
+                        <button class="tab-btn" data-category="eventos">4. SIPAT & Cooperativas (25)</button>
+                    </div>
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" id="kwSearch" placeholder="Pesquisar termo...">
+                    </div>
+                </div>
+
+                <!-- Action Bar -->
+                <div class="action-bar">
+                    <div class="selection-status">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="selectAll">
+                            <span class="checkmark"></span>
+                            Selecionar Todos
+                        </label>
+                        <span id="selectedCount" class="selected-badge">0 de 100 selecionadas</span>
+                    </div>
+                    <div class="action-buttons">
+                        <button class="btn btn-secondary" id="btnCopySelected">
+                            <i class="fa-solid fa-copy"></i> Copiar Selecionadas
+                        </button>
+                        <button class="btn btn-primary" id="btnExportCsv">
+                            <i class="fa-solid fa-file-csv"></i> Exportar para Google Ads (CSV)
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Keywords List -->
+                <div class="keywords-grid-container">
+                    <div class="keywords-list" id="keywordsContainer">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 4: NEGATIVES -->
+            <section id="negatives" class="content-section">
+                <div class="section-title-bar">
+                    <div>
+                        <h3><i class="fa-solid fa-ban"></i> Palavras-Chave Negativas Recomendadas</h3>
+                        <p>Essencial para evitar cliques desnecessários de estudantes, concorrentes ou curiosos.</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-2">
+                    <div class="card card-negative">
+                        <div class="card-title text-danger">
+                            <h4><i class="fa-solid fa-triangle-exclamation"></i> Por que Negativar é Vital para R$ 16/dia?</h4>
+                        </div>
+                        <div class="card-body">
+                            <p>O Google Ads por padrão exibe seus anúncios para termos similares. Se você não negativar de imediato os termos de estudo e gratuidade, o seu orçamento diário sumirá com buscas de pessoas que procuram conteúdos gratuitos e não contratação profissional.</p>
+                            <p><strong>Exemplo:</strong> Alguém buscando por <em>"palestra SIPAT gratuita PDF"</em> ativaria seu anúncio se você comprar a palavra-chave <em>"palestrante para SIPAT"</em> sem negativar <em>"gratuita"</em> e <em>"PDF"</em>.</p>
+                        </div>
+                    </div>
+                    <div class="card card-negative-list">
+                        <div class="card-header-flex">
+                            <h4>Lista Pronta para Negativar</h4>
+                            <button class="btn btn-sm btn-outline-danger" id="btnCopyNegatives">
+                                <i class="fa-solid fa-copy"></i> Copiar Lista
+                            </button>
+                        </div>
+                        <div class="card-body">
+                            <div class="negatives-tags" id="negativesContainer">
+                                <!-- JS populated -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: SIMULATOR -->
+            <section id="simulator" class="content-section">
+                <div class="section-title-bar">
+                    <div>
+                        <h3><i class="fa-solid fa-calculator"></i> Simulador de CPC e Orçamento Diário</h3>
+                        <p>Veja como o custo por clique impacta a quantidade de visitas e leads gerados.</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-3">
+                    <!-- Left: Control panel -->
+                    <div class="card col-span-1">
+                        <div class="card-title">
+                            <h4>Parâmetros da Campanha</h4>
+                        </div>
+                        <div class="card-body">
+                            <div class="form-group">
+                                <label for="simBudget">Orçamento Diário (R$)</label>
+                                <div class="input-wrapper">
+                                    <span class="input-prefix">R$</span>
+                                    <input type="number" id="simBudget" value="16.00" step="1" min="5">
+                                </div>
+                            </div>
+
+                            <div class="form-group margin-top">
+                                <label for="simCpc">CPC Máximo Simulado (R$)</label>
+                                <div class="slider-wrapper">
+                                    <input type="range" id="simCpc" min="1.00" max="10.00" step="0.10" value="4.89">
+                                    <div class="slider-values">
+                                        <span>R$ 1,00</span>
+                                        <span id="sliderCpcVal" class="text-highlight">R$ 4,89</span>
+                                        <span>R$ 10,00</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group margin-top">
+                                <label for="simConversion">Taxa de Conversão Esperada (%)</label>
+                                <div class="slider-wrapper">
+                                    <input type="range" id="simConversion" min="1" max="50" step="1" value="15">
+                                    <div class="slider-values">
+                                        <span>1%</span>
+                                        <span id="sliderConvVal" class="text-highlight">15%</span>
+                                        <span>50%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Results Dashboard -->
+                    <div class="card col-span-2 card-results">
+                        <div class="card-title">
+                            <h4>Projeções Diárias, Semanais e Mensais</h4>
+                        </div>
+                        <div class="card-body grid grid-2 gap-medium">
+                            <div class="result-tile">
+                                <span class="tile-label">Cliques por Dia</span>
+                                <span class="tile-val" id="resDailyClicks">3.3</span>
+                                <span class="tile-sub">Acessos no site por dia</span>
+                            </div>
+                            <div class="result-tile">
+                                <span class="tile-label">Custo por Lead (CPL)</span>
+                                <span class="tile-val highlight" id="resCpl">R$ 32,60</span>
+                                <span class="tile-sub">Investimento estimado por lead</span>
+                            </div>
+                            <div class="result-tile">
+                                <span class="tile-label">Cliques por Mês</span>
+                                <span class="tile-val" id="resMonthlyClicks">98</span>
+                                <span class="tile-sub">Investimento de R$ 480,00</span>
+                            </div>
+                            <div class="result-tile">
+                                <span class="tile-label">Leads por Mês</span>
+                                <span class="tile-val success" id="resMonthlyLeads">15</span>
+                                <span class="tile-sub">Formulários enviados/mês</span>
+                            </div>
+                        </div>
+                        <div class="card-footer alert-box">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <span>Com CPC de R$ 4,89 e Taxa de 15%, precisamos de cerca de 7 cliques para gerar 1 lead. Mantenha os termos de correspondência exata para baixar o CPC médio!</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 6: RECOMMENDATIONS -->
+            <section id="recommendations" class="content-section">
+                <div class="section-title-bar">
+                    <div>
+                        <h3><i class="fa-solid fa-lightbulb"></i> Diretrizes e Recomendações da Mentora</h3>
+                        <p>Passo a passo para reativar e configurar o Google Ads com segurança.</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-2">
+                    <div class="card">
+                        <div class="card-title">
+                            <h4>1. Estratégia de Lances</h4>
+                        </div>
+                        <div class="card-body">
+                            <ul class="styled-list">
+                                <li>
+                                    <div class="list-title">Comece com "Maximizar Cliques"</div>
+                                    <p>Como a campanha está sendo reativada, o Google Ads precisa de dados de tráfego. Configure um <strong>limite de lance de CPC máximo de R$ 6,00</strong> para evitar que um único clique consuma 40% do orçamento do dia.</p>
+                                </li>
+                                <li>
+                                    <div class="list-title">Mude para "Maximizar Conversões" no futuro</div>
+                                    <p>Migre para Maximizar Conversões somente quando a conta acumular pelo menos <strong>15 conversões válidas nos últimos 30 dias</strong>.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">
+                            <h4>2. Ajuste Geográfico Cirúrgico</h4>
+                        </div>
+                        <div class="card-body">
+                            <ul class="styled-list">
+                                <li>
+                                    <div class="list-title">Segmentação Localizada</div>
+                                    <p>A campanha está configurada para as regiões <strong>Sul e Sudeste</strong>. Contudo, o estado de São Paulo (SP) costuma concentrar o maior volume de buscas e pode consumir os R$ 16,00/dia rapidamente sozinho.</p>
+                                </li>
+                                <li>
+                                    <div class="list-title">Ajuste de lances de localidade</div>
+                                    <p>Se notar que SP está engolindo a verba sem gerar leads de qualidade, limite a segmentação apenas às <strong>regiões metropolitanas e capitais</strong> do Sul/Sudeste ou aplique um ajuste de lance negativo (ex: -20%) em SP.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">
+                            <h4>3. Estruturação dos Anúncios</h4>
+                        </div>
+                        <div class="card-body">
+                            <ul class="styled-list">
+                                <li>
+                                    <div class="list-title">Anúncios Responsivos de Pesquisa (RSA)</div>
+                                    <p>Crie pelo menos 1 anúncio responsivo muito forte por grupo de anúncio. Insira termos específicos da Sirlei e chamadas para ação claras como "Orçamento Rápido para Empresas".</p>
+                                </li>
+                                <li>
+                                    <div class="list-title">Gatilhos Mentais & Títulos Recomendados</div>
+                                    <p>Use títulos focados em dores de RH e lideranças:</p>
+                                    <span class="tag tag-title">Palestrante Sirlei Benetti</span>
+                                    <span class="tag tag-title">Palestra de Liderança Corporativa</span>
+                                    <span class="tag tag-title">Treinamento de Equipes de Alto Impacto</span>
+                                    <span class="tag tag-title">Comunicação Sem Ruídos na Empresa</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">
+                            <h4>4. Página de Destino (Landing Page)</h4>
+                        </div>
+                        <div class="card-body">
+                            <ul class="styled-list">
+                                <li>
+                                    <div class="list-title">Foco total no Formulário</div>
+                                    <p>O link final do anúncio deve levar a uma Landing Page otimizada onde o formulário esteja visível "acima da dobra" (sem precisar rolar a tela). O formulário deve ter no máximo 4 campos: Nome, E-mail Corporativo, Empresa e Telefone/WhatsApp.</p>
+                                </li>
+                                <li>
+                                    <div class="list-title">Prova Social Exposta</div>
+                                    <p>Apresente logotipos de marcas que a Sirlei já atendeu e vídeos de treinamentos reais para elevar a conversão.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastMsg">Copiado com sucesso!</span>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
